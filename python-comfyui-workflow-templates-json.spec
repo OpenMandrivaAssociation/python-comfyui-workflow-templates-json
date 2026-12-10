@@ -1,5 +1,5 @@
 Name:		python-comfyui-workflow-templates-json
-Version:	0.1.155
+Version:	0.1.156
 Release:	1
 Summary:	Workflow template JSON for ComfyUI
 License:	MIT
